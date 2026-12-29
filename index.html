@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three-Question Quiz</title>
+  <meta name="description" content="A clean, responsive three-question quiz built with HTML, CSS, and JavaScript for EdBytes TASK-FSD-03.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <main class="quiz-app" aria-labelledby="quiz-title">
+      <header class="app-header">
+        <div class="header-top">
+          <div>
+            <p class="eyebrow">EdBytes FSD-03</p>
+            <h1 id="quiz-title">Three-Question Quiz</h1>
+          </div>
+          <span id="progress" class="progress-badge" aria-live="polite">Question 1 of 3</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </header>
+
+      <section id="quiz-panel" class="quiz-panel" aria-label="Current question">
+        <h2 id="question" class="question-text"></h2>
+        <div id="answers" class="answers-list" role="group" aria-labelledby="question"></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <div class="actions-row">
+          <button type="button" id="next" class="btn-primary">Next question</button>
+        </div>
+      </section>
+
+      <section id="results-panel" class="results-panel" aria-label="Quiz results" hidden>
+        <p class="results-eyebrow">Quiz complete</p>
+        <p id="score" class="score-display" aria-live="polite"></p>
+        <p id="result-message" class="result-message"></p>
+
+        <div class="summary-grid" role="list" aria-label="Score breakdown">
+          <div class="summary-item summary-item--correct" role="listitem">
+            <span class="summary-label">Correct answers</span>
+            <span id="correct-count" class="summary-value">0</span>
+          </div>
+          <div class="summary-item summary-item--incorrect" role="listitem">
+            <span class="summary-label">Incorrect answers</span>
+            <span id="incorrect-count" class="summary-value">0</span>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" id="restart" class="btn-secondary">Restart quiz</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Select one answer per question. Each question is scored once.</p>
+    </footer>
+  </div>
+</body>
+</html>
